@@ -3,10 +3,145 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lohpa's Electrical Grimoire</title>
-  <meta http-equiv="refresh" content="0; url=../">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Lohpa: Electrician Calculator — an electrician calculator for the field.">
+  <title>Lohpa: Electrician Calculator</title>
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --btn-bg: #2563eb;
+      --btn-bg-hover: #3b82f6;
+      --btn-text: #ffffff;
+      --footer: #64748b;
+      --focus: #93c5fd;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 1.5rem 1.25rem 2rem;
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 28rem;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .tagline {
+      margin: 0 0 2rem;
+      color: var(--muted);
+      font-size: 1.0625rem;
+    }
+
+    .stores {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      width: 100%;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 3rem;
+      padding: 0.85rem 1.25rem;
+      border-radius: 0.75rem;
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      font: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .btn:hover {
+      background: var(--btn-bg-hover);
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    footer {
+      width: 100%;
+      max-width: 28rem;
+      margin: 2.5rem auto 0;
+      text-align: center;
+      color: var(--footer);
+      font-size: 0.8125rem;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+
+    footer a:hover,
+    footer a:focus-visible {
+      color: var(--text);
+    }
+
+    footer .llc {
+      display: block;
+      margin-top: 0.4rem;
+    }
+
+    @media (min-width: 28rem) {
+      .stores {
+        flex-direction: row;
+      }
+    }
+  </style>
 </head>
 <body>
-  <p><a href="../">Lohpa's Electrical Grimoire</a></p>
+  <main>
+    <h1>Lohpa: Electrician Calculator</h1>
+    <p class="tagline">An electrician calculator for the field.</p>
+    <div class="stores">
+      <a class="btn" href="https://apps.apple.com/us/app/lohpa-electrician-calculator/id6783088487">Download on the App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.houseperezalvarez.lohpagrimoire&utm_source=launch_page&utm_medium=video&utm_campaign=shorts_nov26">Get it on Google Play</a>
+    </div>
+  </main>
+  <footer>
+    <a href="../">Privacy Policy</a>
+    <span class="llc">HOUSE PEREZ ALVAREZ LLC</span>
+  </footer>
 </body>
 </html>
